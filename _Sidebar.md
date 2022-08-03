@@ -1,5 +1,7 @@
 ## Contents
 
+- [[Home]]
+
 ### Development
 
 - [[Architecture]]
