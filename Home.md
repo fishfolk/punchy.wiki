@@ -2,13 +2,4 @@ Welcome to the punchy wiki! This is the home for developer and contributor docum
 
 This documentation is work-in-progress, and any help with it is appreciated!
 
-## Contents
-
-### Development
-
-- [[Architecture]]
-
-### Resources
-
-- [[Assets]]
-- [[Tutorials]]
+The sidebar contains the wiki outline with links to helpful pages.
