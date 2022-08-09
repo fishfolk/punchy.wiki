@@ -159,5 +159,5 @@ All that has "nothing" to do with scripting. But it makes it does make it trivia
 
 And this pattern, again, is helpful even if we only ever wrote Rust.
 
-*Discussion:* [#211](https://github.com/fishfolks/punchy/discussions/211)
+*Discussion:* [#211](https://github.com/fishfolks/punchy/discussions/211) \
 *PR:* [#203](https://github.com/fishfolks/punchy/pull/203)
