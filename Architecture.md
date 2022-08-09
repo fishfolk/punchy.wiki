@@ -1,6 +1,6 @@
 ## Code Organization
 
-Most of Punchy is organized into Bevy plugins, each in it's own module, named after the plugin. Some modules do not contain plugins, bug instead contain useful types or helpers, such as `utils.rs` and `metadata.rs`.
+Most of Punchy is organized into modules. Many of these modules represent a Bevy plugin, named after the module.
 
 While not all systems have been removed from `main.rs` yet, most of the system scheduling and systems live in their own modules, and `main.rs` is mostly responsible for the initial configuration setup and for adding plugins.
 
@@ -84,3 +84,13 @@ Initiates the load of game assets and levels. Also contains the systems that hot
 #### Enemy AI ( `enemy_ai.rs` )
 
 Contains the enemy AI logic. This is currently very simple. More details are in [[Enemy AI]].
+
+#### Engine Config ( `config.rs` )
+
+This contains the engine config, which for native platforms is loaded from the CLI arguments, and for the web platform is loaded from the web query string.
+
+Engine config is reserved for things that are required be configured before the game starts, such as the asset dir and log level.
+
+#### `enemy.rs`, `fighter.rs`, `item.rs`
+
+These contain bundles for fighters, enemies, and items. They my grow to contain systems related to those bundles later.
