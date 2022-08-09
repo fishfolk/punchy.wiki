@@ -5,6 +5,7 @@
 ### Development
 
 - [[Architecture]]
+  - [[Fighter State Transitions in Depth]]
 
 ### Resources
 
