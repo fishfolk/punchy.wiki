@@ -6,6 +6,7 @@
 
 - [[Architecture]]
   - [[Fighter State Machine]]
+  - [[Enemy AI]]
 
 ### Resources
 
