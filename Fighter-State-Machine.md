@@ -8,6 +8,8 @@ This has a number of benefits:
 - It increases the possibility for future status effects to be able to implemented/modded without requiring a change to core for every new status effect.
 - It makes it possible for mods/scripts to add new fighter attacks once scripting is implemented.
 
+The state machine is implemented in `figher_state.rs`.
+
 ## Core Concepts
 
 ### 1 State = 1 Component
