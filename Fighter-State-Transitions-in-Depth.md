@@ -1,4 +1,4 @@
-## Intro
+### Intro
 
 In Punchy we use dynamic state system to represent our fighter state machine. It uses a couple of Bevy's more dynamic features such as `Reflect` to allow us to have any number of different states for the fighter, which we do not need know at compile time. This may sound like it's only useful for scripting, and though it does make scripted attacks _way_ easier to implement later, it is still absolutely useful and utilized in the current state system completely irrespective of any scripting effort.
 
@@ -67,10 +67,15 @@ pub fn apply<CurrentState: Component>(self, entity: Entity, commands: &mut Comma
 
 The `reflect_component` has the type information needed to insert a new instance of the type-erased component onto the entity with the `insert` function. And we must pass it the `world`, the `entity` to add the component to, and our `Box<dyn Reflect>` which contains our actual component data.
 
----
+### Conclusion
 
 That completes the workflow and allows us to store a bunch of transitions to any kind of new state in a single queue. And using components instead of an enum allows us to use the awesome Bevy component filtering syntax in our queries.
 
-All that has "nothing" to do with scripting. But it makes it does make it trivial for a script to decide to emit a state transition intent for a new, unknown state, that is handled by the script. As long as the priority is higher than the existing state, the state will transition in the Rust system, and at that point the script state handler takes over and can control the player however it wants at that point. Voilà! You have a new attack/status effect/whatever without modifying core.
+All that has "nothing" to do with scripting. But it does make it trivial for a script to decide to emit a state transition intent for a new, unknown state, that is handled by the script. As long as the priority is higher than the existing state, the state will transition in the Rust system, and at that point the script state handler takes over and can control the player however it wants at that point. Voilà! You have a new attack/status effect/whatever without modifying core.
 
 And this pattern, again, is helpful even if we only ever wrote Rust.
+
+- - -
+
+Discussion: [#211](https://github.com/fishfolks/punchy/pull/211)
+PR: [#203](https://github.com/fishfolks/punchy/pull/203)
