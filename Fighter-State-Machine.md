@@ -158,3 +158,6 @@ That completes the workflow and allows us to store a bunch of transitions to any
 All that has "nothing" to do with scripting. But it makes it does make it trivial for a script to decide to emit a state transition intent for a new, unknown state, that is handled by the script. As long as the priority is higher than the existing state, the state will transition in the Rust system, and at that point the script state handler takes over and can control the player however it wants at that point. Voilà! You have a new attack/status effect/whatever without modifying core.
 
 And this pattern, again, is helpful even if we only ever wrote Rust.
+
+*Discussion:* [#211](https://github.com/fishfolks/punchy/discussions/211)
+*PR:* [#203](https://github.com/fishfolks/punchy/pull/203)
