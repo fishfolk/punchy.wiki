@@ -1,5 +1,7 @@
 # Introduction
 
+_Implemented in `figher_state.rs`._
+
 The Punchy fighter state machine uses a novel technique that allows us to have any number of different fighter states, and lets us easily add new states, without requiring modification to existing states. This decentralizes the state machine, allowing each state to be implemented relatively independently, in separate systems.
 
 This has a number of benefits:
@@ -7,8 +9,6 @@ This has a number of benefits:
 - It becomes easier to build new fighter moves and behaviors.
 - It increases the possibility for future status effects to be able to implemented/modded without requiring a change to core for every new status effect.
 - It makes it possible for mods/scripts to add new fighter attacks once scripting is implemented.
-
-The state machine is implemented in `figher_state.rs`.
 
 ## Core Concepts
 
@@ -81,7 +81,7 @@ Additive states are useful for states that spawn items or perform additional tas
 
 Additive states should be used _carefully_ and you should **avoid having two states active at the same time that both access the same components on the fighter**.
 
-## Details & Code
+## Implementation Details
 
 The fighter state implementation is in `fighter_state.rs`, and here we'll go through some important pieces and some implementation details.
 
