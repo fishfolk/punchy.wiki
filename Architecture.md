@@ -94,3 +94,7 @@ Engine config is reserved for things that are required be configured before the 
 #### `enemy.rs`, `fighter.rs`, `item.rs`
 
 These contain bundles for fighters, enemies, and items. They my grow to contain systems related to those bundles later.
+
+---
+
+*Discussion:* [#216](https://github.com/fishfolks/punchy/discussions/216)
