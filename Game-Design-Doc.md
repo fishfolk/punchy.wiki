@@ -127,14 +127,14 @@ The controls are configurable in the settings menu.
 
 # Key Information
 
-🎮**Status:** In development\n
-👾**Genre:** Beat'em up\n
-👨‍👩‍👧‍👦**Number of Players:** 1-4 (1-2 in demo)\n
-
-⚙**Engine:** Bevy (Rust)\n
-🕹**Platforms:** PC (eventually Switch, Xbox & PlayStation)\n
-🔧**GitHub:** https://github.com/fishfight/punchy\n
-✨**Itch io:** https://spicylobster.itch.io/punchy\n
+🎮**Status:** In development  
+👾**Genre:** Beat'em up  
+👨‍👩‍👧‍👦**Number of Players:** 1-4 (1-2 in demo)  
+  
+⚙**Engine:** Bevy (Rust)  
+🕹**Platforms:** PC (eventually Switch, Xbox & PlayStation)  
+🔧**GitHub:** https://github.com/fishfight/punchy  
+✨**Itch io:** https://spicylobster.itch.io/punchy  
 
 ## Credits
 **The team:**
