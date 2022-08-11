@@ -102,7 +102,7 @@ The first stage starts off with a tutorial in a jungle, after which the action m
 ## Current version ==v0.0.3== online build:
 https://fishfolks.github.io/punchy/player/v0.0.3/
 
-__ All official releases can be found on [Github Releases page](https://github.com/fishfolks/punchy/releases). __
+__All official releases can be found on [Github Releases page](https://github.com/fishfolks/punchy/releases).__
 
 ### Default Key Bindings
 | Action | Keyboard Left | Keyboard Right | Gamepad |
