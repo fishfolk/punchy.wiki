@@ -86,6 +86,7 @@ Here comes the Big Bass Boss. He's slow and heavy, but his stomp and headbash at
 
 ## Weapons
 ![](https://cdn.discordapp.com/attachments/929702710608023552/972942117108338688/unknown.png)
+
 Players, as well as some enemies, can pick up various sea-themed weapons to bash their enemies with. Some are swingable, and some can be thrown.
 Each weapon has its own damage, range, speed and durability.
 
@@ -94,6 +95,7 @@ Each weapon has its own damage, range, speed and durability.
 ## Stages
 Each stage of the game is made up of a couple sub-stages.
 The first stage starts off with a tutorial in a jungle, after which the action moves to a troublemaker-filled beach.
+
 ![](https://cdn.discordapp.com/attachments/870369448563965982/1003461544430014585/unknown.png)
 
 > Further stages are planned to take place in: the deep sea, the Atlantis, an alien starfish lair and back at the now-mechanized beach.
@@ -125,14 +127,14 @@ The controls are configurable in the settings menu.
 
 # Key Information
 
-🎮**Status:** In development
-👾**Genre:** Beat'em up
-👨‍👩‍👧‍👦**Number of Players:** 1-4 (1-2 in demo)
+🎮**Status:** In development\n
+👾**Genre:** Beat'em up\n
+👨‍👩‍👧‍👦**Number of Players:** 1-4 (1-2 in demo)\n
 
-⚙**Engine:** Bevy (Rust)
-🕹**Platforms:** PC (eventually Switch, Xbox & PlayStation)
-🔧**GitHub:** https://github.com/fishfight/punchy
-✨**Itch io:** https://spicylobster.itch.io/punchy
+⚙**Engine:** Bevy (Rust)\n
+🕹**Platforms:** PC (eventually Switch, Xbox & PlayStation)\n
+🔧**GitHub:** https://github.com/fishfight/punchy\n
+✨**Itch io:** https://spicylobster.itch.io/punchy\n
 
 ## Credits
 **The team:**
