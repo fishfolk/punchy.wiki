@@ -4,9 +4,8 @@
 ## Introduction
 **Fish Folk: Punchy** is a 2.5D side-scroller beat'em-up game, played up to 4 players on a shared screen or online. Explore a wacky, fishy world and fight for your peace, one punch at a time!
 
-:::info
-Punchy is also the next entry in the family of Fish Folk games.
-:::
+> Punchy is also the next entry in the family of Fish Folk games.
+
 ### Key features
 
 * Play alone or with up to 3 other players in local or online multiplayer
