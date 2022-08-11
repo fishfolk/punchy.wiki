@@ -10,5 +10,6 @@
 
 ### Resources
 
+- [[Game Design Doc]]
 - [[Assets]]
 - [[Tutorials]]
