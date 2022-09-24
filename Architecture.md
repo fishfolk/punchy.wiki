@@ -2,7 +2,7 @@
 
 Most of Punchy is organized into modules. Many of these modules represent a Bevy plugin, named after the module.
 
-While not all systems have been removed from `main.rs` yet, most of the system scheduling and systems live in their own modules, and `main.rs` is mostly responsible for the initial configuration setup and for adding plugins.
+`main.rs` is responsible for initializing the engine config, installing the Bevy plugins, and spawning the initial game asset. All the rest of the game logic is in plugins.
 
 ### Assets & Metadata
 
@@ -25,7 +25,16 @@ The three major modules involved in asset loading are:
 - `loading.rs`
   - Contains the startup game and level loading code and hot reloading systems.
 
-### Plugins
+
+### Scripts
+
+In addition to YAML and artwork assets such as images and sounds, some of the game logic is implemented by script assets. The plan is to start trying to move as much of the gameplay code as we can into scripts, as we work on adding the capabilities that we need to the scripting API.
+
+At the time of writing, scripting was recently added with [#255](https://github.com/fishfolks/punchy/pull/255), and the health item is the only item defined by a script so far.
+
+A more in-depth overview of scripting can be found in [[Scripting]].
+
+### Bevy Plugins
 
 Some of the plugins include:
 
