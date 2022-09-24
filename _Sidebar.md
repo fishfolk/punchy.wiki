@@ -7,6 +7,7 @@
 - [[Architecture]]
   - [[Fighter State Machine]]
   - [[Enemy AI]]
+  - [[Scripting]]
 
 ### Resources
 
