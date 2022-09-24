@@ -88,6 +88,10 @@ This contains platform specific integration code, such as the `Storage` interfac
 
 Initiates the load of game assets and levels. Also contains the systems that hot-reload specific asset types such as fighers.
 
+#### Scripting Plugin ( `scripting.rs` )
+
+The scripting plugin uses [`bevy_mod_js_scripting`](https://github.com/jakobhellermann/bevy_mod_js_scripting/) to enable the scripting API. It also implements custom JS bindings needed by punchy, such as the item grab and drop event readers.
+
 ### Other Modules
 
 #### Enemy AI ( `enemy_ai.rs` )
