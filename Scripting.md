@@ -11,6 +11,7 @@ The goal is not to allow scripts to change the game architecture. Most of the ga
 
 [`bevy_mod_js_scripting`]: https://github.com/jakobhellermann/bevy_mod_js_scripting/
 
-## Tutorial
+## Tutorials
 
-Since the scripting API is in flux, we won't include a tutorial here, but you can see [`demo_script.ts`](https://github.com/fishfolks/punchy/tree/master/assets/scripts/demo_script.ts) for a walkthrough.
+- The included [`demo_script.ts`](https://github.com/fishfolks/punchy/tree/master/assets/scripts/demo_script.ts) has a tutorial-like overview of the scripting API.
+- The [`health.ts`](https://github.com/fishfolks/punchy/tree/master/assets/items/health/health.ts) demonstrates how to make a simple item with the scripting API.
