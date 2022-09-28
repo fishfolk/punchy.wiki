@@ -8,6 +8,7 @@
   - [[Fighter State Machine]]
   - [[Enemy AI]]
   - [[Scripting]]
+  - [[Items]]
 
 ### Resources
 
