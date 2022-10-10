@@ -131,7 +131,7 @@ if intent.priority > current_state_priority {
 
 We are saying that we want to take the component stored in the `StateTransition` `intent` and add it to the fighter, even though we don't know what component that is, because it's been type erased.
 
-After my latest commit, to get rid of the confusing commands stuff, `StateTransition::apply` looks like this:
+`StateTransition::apply` looks like this:
 
 ```rust
 pub fn apply<CurrentState: Component>(self, entity: Entity, commands: &mut Commands) -> bool {
